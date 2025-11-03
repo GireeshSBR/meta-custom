@@ -1,0 +1,5 @@
+#!/bin/sh
+
+TEMPLATECONF=$(pwd)/meta-custom/setup/conf source poky/oe-init-build-env
+
+sed -i "s/##MACHINE##/raspberrypi4/" conf/local.conf
